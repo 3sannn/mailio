@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy
+asyncpg
+supabase
+redis
+celery
+python-dotenv
+httpx
+dnspython
+email-validator
+pyjwt
